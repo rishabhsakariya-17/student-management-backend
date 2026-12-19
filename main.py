@@ -9,6 +9,11 @@ load_dotenv()
 
 app = FastAPI()
 
+origins = [
+    "http://localhost:3000",
+    "https://yourdomain.com",
+]
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],  # Allows specific origins defined in the list above
